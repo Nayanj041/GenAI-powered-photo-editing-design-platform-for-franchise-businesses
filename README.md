@@ -1,0 +1,1 @@
+# GenAI-powered-photo-editing-design-platform-for-franchise-businesses
